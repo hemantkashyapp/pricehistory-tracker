@@ -1,11 +1,11 @@
 
 export const PRODUCTS = [
-
     {
         id: "boat-rockerz-255-pro-plus",
         title: "boAt Rockerz 255 Pro+ Bluetooth Neckband",
         category: "Electronics",
         store: "Amazon.in",
+        thumbnail: "/products/boat-neckband.jpeg",
         currentPrice: 999,
         history: [
             { date: "2026-06-01", price: 1499 },
@@ -21,6 +21,7 @@ export const PRODUCTS = [
         title: "boAt Airdopes 141 TWS Earbuds",
         category: "Electronics",
         store: "Amazon.in",
+        thumbnail: "/products/boat141.png",
         currentPrice: 899,
         history: [
             { date: "2026-06-01", price: 1499 },
@@ -36,6 +37,7 @@ export const PRODUCTS = [
         title: "boAt Swift Lynk USB-C Hub with 100W PD, 2-Way Display",
         category: "Electronics",
         store: "Amazon.in",
+        thumbnail: "/products/boatpbnk.jpeg",
         currentPrice: 399,
         history: [
             { date: "2026-06-01", price: 2999 },
@@ -51,6 +53,7 @@ export const PRODUCTS = [
         title: "IKALL W1 Smart Watch with 1.82\" HD Display",
         category: "Electronics",
         store: "Amazon.in",
+        thumbnail: "/products/ikll.jpeg",
         currentPrice: 224,
         history: [
             { date: "2026-06-01", price: 3999 },
@@ -66,6 +69,7 @@ export const PRODUCTS = [
         title: "Noise ColorFit Qube Smartwatch",
         category: "Electronics",
         store: "Flipkart.com",
+        thumbnail: "/products/noise1.jpeg",
         currentPrice: 1499,
         history: [
             { date: "2026-06-01", price: 2499 },
@@ -81,6 +85,7 @@ export const PRODUCTS = [
         title: "NoiseFit Active Smartwatch with SpO2 Monitoring",
         category: "Electronics",
         store: "Flipkart.com",
+        thumbnail: "/products/noise2.jpeg",
         currentPrice: 1799,
         history: [
             { date: "2026-06-01", price: 3499 },
@@ -96,6 +101,7 @@ export const PRODUCTS = [
         title: "Fire-Boltt Ninja Calling Smartwatch",
         category: "Electronics",
         store: "Flipkart.com",
+        thumbnail: "/products/ninja1.jpeg",
         currentPrice: 999,
         history: [
             { date: "2026-06-01", price: 1699 },
@@ -111,6 +117,7 @@ export const PRODUCTS = [
         title: "Multifunctional Screen Cleaning Brush 2-in-1 Mesh",
         category: "Electronics",
         store: "Amazon.in",
+        thumbnail: "/products/sbrush.jpeg",
         currentPrice: 83,
         history: [
             { date: "2026-06-01", price: 371 },
@@ -127,6 +134,7 @@ export const PRODUCTS = [
         title: "Zuku Toilet Cleaning Brush with Holder, Bathroom Set",
         category: "Home & Kitchen",
         store: "Amazon.in",
+        thumbnail: "/products/tbrush.jpeg",
         currentPrice: 136,
         history: [
             { date: "2026-06-01", price: 395 },
@@ -142,6 +150,7 @@ export const PRODUCTS = [
         title: "Milton Thermosteel Insulated Water Bottle, 1L",
         category: "Home & Kitchen",
         store: "Flipkart.com",
+        thumbnail: "/products/mil.jpeg",
         currentPrice: 449,
         history: [
             { date: "2026-06-01", price: 899 },
@@ -157,6 +166,7 @@ export const PRODUCTS = [
         title: "Cello Puro Steel-X Stainless Steel Water Bottle, 1L",
         category: "Home & Kitchen",
         store: "Amazon.in",
+        thumbnail: "/products/cello.jpeg",
         currentPrice: 399,
         history: [
             { date: "2026-06-01", price: 599 },
@@ -172,6 +182,7 @@ export const PRODUCTS = [
         title: "Prestige PIC 3.1 V3 1900-Watt Induction Cooktop",
         category: "Home & Kitchen",
         store: "Amazon.in",
+        thumbnail: "/products/prest.jpg",
         currentPrice: 1799,
         history: [
             { date: "2026-06-01", price: 2395 },
@@ -182,11 +193,14 @@ export const PRODUCTS = [
             { date: "2026-08-20", price: 1799 }
         ]
     },
+
+    // ------------------------------ FITNESS ------------------------------
     {
         id: "gym-combo",
         title: "3-in-1 Gym Combo Adjustable Dumbbells Set",
         category: "Fitness",
         store: "Amazon.in",
+        thumbnail: "/products/dumb.jpeg",
         currentPrice: 529,
         history: [
             { date: "2026-06-01", price: 1300 },
@@ -202,6 +216,7 @@ export const PRODUCTS = [
         title: "Strauss Anti-Skid Yoga Mat, 6mm",
         category: "Fitness",
         store: "Flipkart.com",
+        thumbnail: "/products/yogamat.jpeg",
         currentPrice: 349,
         history: [
             { date: "2026-06-01", price: 899 },
@@ -217,6 +232,7 @@ export const PRODUCTS = [
         title: "Strauss Resistance Bands Set with 5 Levels",
         category: "Fitness",
         store: "Amazon.in",
+        thumbnail: "/products/strauss.jpeg",
         currentPrice: 449,
         history: [
             { date: "2026-06-01", price: 799 },
@@ -228,11 +244,13 @@ export const PRODUCTS = [
         ]
     },
 
+    // ------------------------------ FASHION ------------------------------
     {
         id: "wildcraft-backpack",
         title: "Wildcraft Casual Backpack 30L, Water Resistant",
         category: "Fashion",
         store: "Flipkart.com",
+        thumbnail: "/products/wildcraft.jpeg",
         currentPrice: 899,
         history: [
             { date: "2026-06-01", price: 1799 },
@@ -248,6 +266,7 @@ export const PRODUCTS = [
         title: "Campus Men's Running Sneakers",
         category: "Fashion",
         store: "Flipkart.com",
+        thumbnail: "/products/campus.jpeg",
         currentPrice: 1099,
         history: [
             { date: "2026-06-01", price: 2199 },
@@ -263,6 +282,7 @@ export const PRODUCTS = [
         title: "American Tourister Cabin Luggage Trolley Bag",
         category: "Fashion",
         store: "Flipkart.com",
+        thumbnail: "/products/at.jpg",
         currentPrice: 2499,
         history: [
             { date: "2026-06-01", price: 4999 },
@@ -278,6 +298,7 @@ export const PRODUCTS = [
         title: "Fastrack Analog Watch for Men",
         category: "Fashion",
         store: "Flipkart.com",
+        thumbnail: "/products/fastrack.jpeg",
         currentPrice: 895,
         history: [
             { date: "2026-06-01", price: 1495 },
@@ -293,6 +314,7 @@ export const PRODUCTS = [
         title: "Bata Men's Formal Sandals",
         category: "Fashion",
         store: "Amazon.in",
+        thumbnail: "/products/bata.jpeg",
         currentPrice: 699,
         history: [
             { date: "2026-06-01", price: 999 },
@@ -304,11 +326,13 @@ export const PRODUCTS = [
         ]
     },
 
+    // ------------------------------ GROOMING ------------------------------
     {
         id: "nike-deo-combo",
         title: "Nike Women Deodorant Spray Combo (Pack of 3)",
         category: "Grooming",
         store: "Amazon.in",
+        thumbnail: "/products/nike.jpeg",
         currentPrice: 199,
         history: [
             { date: "2026-06-01", price: 1107 },
@@ -324,6 +348,7 @@ export const PRODUCTS = [
         title: "Everyuth Naturals Rejuvenating Cucumber Face Scrub",
         category: "Grooming",
         store: "Amazon.in",
+        thumbnail: "/products/everyuth.jpeg",
         currentPrice: 100,
         history: [
             { date: "2026-06-01", price: 297 },
@@ -339,6 +364,7 @@ export const PRODUCTS = [
         title: "Pink Root Aloe Vera Clay Mask 500gm",
         category: "Grooming",
         store: "Amazon.in",
+        thumbnail: "/products/aloe.jpeg",
         currentPrice: 162,
         history: [
             { date: "2026-06-01", price: 635 },
@@ -354,6 +380,7 @@ export const PRODUCTS = [
         title: "Philips BT3221 Beard Trimmer for Men",
         category: "Grooming",
         store: "Amazon.in",
+        thumbnail: "/products/philips.jpeg",
         currentPrice: 699,
         history: [
             { date: "2026-06-01", price: 1195 },
@@ -370,6 +397,7 @@ export const PRODUCTS = [
         title: "Studds Thunder Full Face Helmet D8 with Visor",
         category: "Automotive",
         store: "Amazon.in",
+        thumbnail: "/products/helmet.jpg",
         currentPrice: 363,
         history: [
             { date: "2026-06-01", price: 1985 },
@@ -381,12 +409,14 @@ export const PRODUCTS = [
         ]
     }
 ];
-
 export function getProductImage(product) {
+    if (product.thumbnail) {
+        return product.thumbnail;
+    }
+
     const label = encodeURIComponent(product.title.split(" ").slice(0, 3).join(" "));
     return `https://placehold.co/400x400/1e293b/94a3b8?text=${label}`;
 }
-
 export function getProductUrl(product) {
     const query = encodeURIComponent(product.title);
 
@@ -405,8 +435,13 @@ export function getPriceStats(product) {
     };
 }
 
-export function formatPrice(value) {
-    return `₹${Number(value).toLocaleString("en-IN")}`;
+export function formatPrice(value, currency = "INR") {
+    const locale = currency === "USD" ? "en-US" : "en-IN";
+
+    return new Intl.NumberFormat(locale, {
+        style: "currency",
+        currency
+    }).format(Number(value));
 }
 
 export function getAllProducts() {
@@ -429,6 +464,7 @@ export function searchProducts(query) {
         product.category.toLowerCase().includes(q)
     );
 }
+
 export function getRecommendations(product, count = 4) {
     const sameCategory = PRODUCTS.filter(
         p => p.id !== product.id && p.category === product.category
