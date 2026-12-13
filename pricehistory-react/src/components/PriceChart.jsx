@@ -1,4 +1,5 @@
 import { useEffect, useRef } from "react";
+
 function PriceChart({ history }) {
   const canvasRef = useRef(null);
 
