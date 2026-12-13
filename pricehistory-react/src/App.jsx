@@ -1,30 +1,47 @@
-import { Route, Routes } from "react-router-dom";
-import Header from "./components/Header";
-import Footer from "./components/Footer";
-import Home from "./pages/Home";
-import ProductPage from "./pages/ProductPage";
-import Wishlist from "./pages/Wishlist";
-import Stores from "./pages/Stores";
-import FlightCompare from "./pages/FlightCompare";
-import BusCompare from "./pages/BusCompare";
-import NotFound from "./pages/NotFound";
-import { WishlistProvider } from "./context/WishlistContext";
+import { lazy, Suspense } from "react";
+import { Navigate, Route, Routes, useLocation } from "react-router-dom";
+import Layout from "./components/Layout";
+import ProtectedRoute from "./components/ProtectedRoute";
+import { useAuth } from "./context/AuthContext";
+
+const Home = lazy(() => import("./pages/Home"));
+const PriceHistory = lazy(() => import("./pages/PriceHistory"));
+const Compare = lazy(() => import("./pages/Compare"));
+const ProductPage = lazy(() => import("./pages/ProductPage"));
+const Stores = lazy(() => import("./pages/Stores"));
+const NotFound = lazy(() => import("./pages/NotFound"));
+const Login = lazy(() => import("./pages/Login"));
+const AmazonImport = lazy(() => import("./pages/AmazonImport"));
+const Deals = lazy(() => import("./pages/Deals"));
+
+function LoginRoute() {
+  const { isAuthenticated } = useAuth();
+  const location = useLocation();
+  if (isAuthenticated) {
+    return <Navigate to={`${location.state?.from?.pathname || "/"}${location.state?.from?.search || ""}${location.state?.from?.hash || ""}`} replace />;
+  }
+  return <Login />;
+}
 
 function App() {
   return (
-    <WishlistProvider>
-      <Header />
+    <Suspense fallback={<main className="container"><p className="loading-message">Loading page…</p></main>}>
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/product/:id" element={<ProductPage />} />
-        <Route path="/wishlist" element={<Wishlist />} />
-        <Route path="/stores" element={<Stores />} />
-        <Route path="/flight-compare" element={<FlightCompare />} />
-        <Route path="/bus-compare" element={<BusCompare />} />
-        <Route path="*" element={<NotFound />} />
+        <Route path="/login" element={<LoginRoute />} />
+        <Route element={<ProtectedRoute />}>
+          <Route element={<Layout />}>
+            <Route path="/" element={<Home />} />
+            <Route path="/price-history" element={<PriceHistory />} />
+            <Route path="/compare" element={<Compare />} />
+            <Route path="/product/:id" element={<ProductPage />} />
+            <Route path="/stores" element={<Stores />} />
+            <Route path="/amazon-import" element={<AmazonImport />} />
+            <Route path="*" element={<NotFound />} />
+            <Route path="/deals" element={<Deals />} />
+          </Route>
+        </Route>
       </Routes>
-      <Footer />
-    </WishlistProvider>
+    </Suspense>
   );
 }
 
